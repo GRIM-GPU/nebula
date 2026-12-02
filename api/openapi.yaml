@@ -9,7 +9,7 @@ info:
     - 상태 값은 장부와 같은 대문자 값이다 (예: `FREE`, `ALLOCATED`).
     - 시각은 RFC 3339 형식이다.
     - 오류 응답은 `{ "code": "...", "message": "..." }` 형태다.
-  version: 0.5.0
+  version: 0.1.0
 paths:
   /healthz:
     get:
