@@ -333,3 +333,11 @@ curl -s -X POST localhost:8080/api/v1/reservations -H 'Content-Type: application
 | `workload` | GPU를 요청한 Pod | 서버1 |
 | `allocation` | 예약과 할당 (출처 RESERVATION / OBSERVED) | 서버2 `allocation` 패키지만 |
 | `allocation_event` | 이력. 추가만 하고 고치거나 지우지 않는다 (트리거가 막음) | 서버2, 서버1(구성 변경) |
+
+## 라이선스
+
+Apache License 2.0으로 배포한다. 전문은 `LICENSE`, 저작권 표시는 `NOTICE`에 있다.
+
+## 과제 정보
+
+이 저장소는 과학기술정보통신부의 재원으로 정보통신기획평가원의 지원을 받아 수행된 AI 클라우드 경쟁력강화 기술개발 사업(No. RS-2026-25518394, 「가상머신과 컨테이너가 혼재하는 단일 노드 환경에서 GPU 자원의 분할, 재구성 및 간섭을 최소화하는 공유 기술 개발」)의 결과물이다.
