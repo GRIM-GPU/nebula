@@ -14,7 +14,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/metrics"
+	"github.com/GRIM-GPU/nebula/internal/metrics"
 )
 
 // Source는 Set으로 넣어 둔 스냅샷을 돌려주는 MetricSource다. 여러 고루틴에서 써도 된다.

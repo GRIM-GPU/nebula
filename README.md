@@ -191,7 +191,7 @@ make deploy-gcp-dev
 Cloud Shell에서는 레포를 받은 뒤 같은 명령을 쓴다. amd64 머신이라 교차 빌드가 없고, kubectl이 있으므로 `KUSTOMIZE_BUILD`로 kubectl에 든 kustomize를 쓰면 Go 툴체인을 내려받지 않는다. 값은 make 인자로 준다.
 
 ```bash
-git clone https://github.com/yjp8842/gpu-pool-manager.git && cd gpu-pool-manager
+git clone https://github.com/GRIM-GPU/nebula.git && cd nebula
 ```
 
 ```bash

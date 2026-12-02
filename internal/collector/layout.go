@@ -6,7 +6,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/metrics"
+	"github.com/GRIM-GPU/nebula/internal/metrics"
 )
 
 // layout은 GPU 한 장의 조각 구성이다: 프로파일 → 조각 수.

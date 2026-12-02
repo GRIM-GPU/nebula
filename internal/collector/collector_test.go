@@ -8,10 +8,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
-	"github.com/yjp8842/gpu-pool-manager/internal/metrics"
-	"github.com/yjp8842/gpu-pool-manager/internal/metrics/fake"
-	"github.com/yjp8842/gpu-pool-manager/internal/testpg"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/metrics"
+	"github.com/GRIM-GPU/nebula/internal/metrics/fake"
+	"github.com/GRIM-GPU/nebula/internal/testpg"
 )
 
 func TestMain(m *testing.M) {

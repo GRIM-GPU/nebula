@@ -15,7 +15,7 @@ import (
 	"github.com/prometheus/common/expfmt"
 	"github.com/prometheus/common/model"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/metrics"
+	"github.com/GRIM-GPU/nebula/internal/metrics"
 )
 
 // 읽는 메트릭. 4.8까지의 이름과 4.9부터의 이름을 함께 둔다.

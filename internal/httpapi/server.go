@@ -12,8 +12,8 @@ import (
 	"log/slog"
 	"net/http"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/allocation"
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/allocation"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
 )
 
 // Server는 장부를 읽어 API에 응답하고, 예약 요청은 allocation.Service에 넘긴다.

@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/kube"
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/kube"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
 )
 
 func (e *env) syncKube(snap kube.Snapshot) KubeStats {

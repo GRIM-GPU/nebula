@@ -16,9 +16,9 @@ import (
 	"log/slog"
 	"time"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/history"
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
-	"github.com/yjp8842/gpu-pool-manager/internal/metrics"
+	"github.com/GRIM-GPU/nebula/internal/history"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/metrics"
 )
 
 // DefaultMissLimit는 카드·조각을 지우기까지의 연속 미관측 횟수다.

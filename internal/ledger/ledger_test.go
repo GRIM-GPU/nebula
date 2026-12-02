@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/testpg"
+	"github.com/GRIM-GPU/nebula/internal/testpg"
 )
 
 // t0은 테스트의 기준 시각이다.

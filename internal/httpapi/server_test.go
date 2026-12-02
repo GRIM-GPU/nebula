@@ -18,13 +18,13 @@ import (
 	"github.com/getkin/kin-openapi/routers"
 	"github.com/getkin/kin-openapi/routers/gorillamux"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/allocation"
-	"github.com/yjp8842/gpu-pool-manager/internal/collector"
-	"github.com/yjp8842/gpu-pool-manager/internal/httpapi"
-	"github.com/yjp8842/gpu-pool-manager/internal/kube"
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
-	"github.com/yjp8842/gpu-pool-manager/internal/metrics/fake"
-	"github.com/yjp8842/gpu-pool-manager/internal/testpg"
+	"github.com/GRIM-GPU/nebula/internal/allocation"
+	"github.com/GRIM-GPU/nebula/internal/collector"
+	"github.com/GRIM-GPU/nebula/internal/httpapi"
+	"github.com/GRIM-GPU/nebula/internal/kube"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/metrics/fake"
+	"github.com/GRIM-GPU/nebula/internal/testpg"
 )
 
 func TestMain(m *testing.M) {

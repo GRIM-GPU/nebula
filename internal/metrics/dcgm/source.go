@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/metrics"
+	"github.com/GRIM-GPU/nebula/internal/metrics"
 )
 
 // Endpoint는 dcgm-exporter 하나의 주소다. Node가 비어 있으면 메트릭의 Hostname 라벨로 노드를 정한다.

@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/history"
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/history"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
 )
 
 // reconcileLockKey는 정합 작업 잠금 키다. 서버2가 여러 개 떠도 정합 작업은 한 곳에서만 돈다.

@@ -3,7 +3,7 @@ package collector
 import (
 	"testing"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
 )
 
 func TestLayoutString(t *testing.T) {

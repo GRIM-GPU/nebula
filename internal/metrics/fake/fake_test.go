@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/metrics"
+	"github.com/GRIM-GPU/nebula/internal/metrics"
 )
 
 func TestFetchReturnsCopies(t *testing.T) {

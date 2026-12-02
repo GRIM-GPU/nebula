@@ -9,7 +9,7 @@ import (
 	"github.com/golang-migrate/migrate/v4"
 	"github.com/jackc/pgx/v5"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/testpg"
+	"github.com/GRIM-GPU/nebula/internal/testpg"
 )
 
 var ledgerTables = []string{

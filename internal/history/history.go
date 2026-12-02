@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
 )
 
 // MIGReconfigured는 GPU 한 장의 조각 구성이 before에서 after로 바뀐 것을 남긴다.

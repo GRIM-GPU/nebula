@@ -17,14 +17,14 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/collector"
-	"github.com/yjp8842/gpu-pool-manager/internal/config"
-	"github.com/yjp8842/gpu-pool-manager/internal/kube"
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
-	"github.com/yjp8842/gpu-pool-manager/internal/metrics"
-	"github.com/yjp8842/gpu-pool-manager/internal/metrics/dcgm"
-	"github.com/yjp8842/gpu-pool-manager/internal/metrics/fake"
-	"github.com/yjp8842/gpu-pool-manager/internal/serve"
+	"github.com/GRIM-GPU/nebula/internal/collector"
+	"github.com/GRIM-GPU/nebula/internal/config"
+	"github.com/GRIM-GPU/nebula/internal/kube"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/metrics"
+	"github.com/GRIM-GPU/nebula/internal/metrics/dcgm"
+	"github.com/GRIM-GPU/nebula/internal/metrics/fake"
+	"github.com/GRIM-GPU/nebula/internal/serve"
 )
 
 func main() {

@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/metrics"
+	"github.com/GRIM-GPU/nebula/internal/metrics"
 )
 
 var t0 = time.Date(2026, 11, 17, 9, 0, 0, 0, time.UTC)

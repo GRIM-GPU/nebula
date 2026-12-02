@@ -15,11 +15,11 @@ import (
 	"sync"
 	"syscall"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/allocation"
-	"github.com/yjp8842/gpu-pool-manager/internal/config"
-	"github.com/yjp8842/gpu-pool-manager/internal/httpapi"
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
-	"github.com/yjp8842/gpu-pool-manager/internal/serve"
+	"github.com/GRIM-GPU/nebula/internal/allocation"
+	"github.com/GRIM-GPU/nebula/internal/config"
+	"github.com/GRIM-GPU/nebula/internal/httpapi"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/serve"
 )
 
 func main() {

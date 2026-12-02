@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/kube"
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/kube"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
 )
 
 // KubeSource는 클러스터 상태를 주는 쪽이다. kube.Watcher가 구현한다.

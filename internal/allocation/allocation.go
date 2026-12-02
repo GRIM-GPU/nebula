@@ -16,8 +16,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/history"
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/history"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
 )
 
 var (

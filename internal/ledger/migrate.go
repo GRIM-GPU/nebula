@@ -9,7 +9,7 @@ import (
 	_ "github.com/golang-migrate/migrate/v4/database/pgx/v5" // pgx5:// 드라이버 등록
 	"github.com/golang-migrate/migrate/v4/source/iofs"
 
-	"github.com/yjp8842/gpu-pool-manager/migrations"
+	"github.com/GRIM-GPU/nebula/migrations"
 )
 
 // Migrate는 migrations/의 SQL을 databaseURL의 DB에 마지막 버전까지 적용한다.

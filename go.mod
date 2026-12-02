@@ -1,4 +1,4 @@
-module github.com/yjp8842/gpu-pool-manager
+module github.com/GRIM-GPU/nebula
 
 go 1.26.4
 

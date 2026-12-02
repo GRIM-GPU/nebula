@@ -5,8 +5,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/allocation"
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/allocation"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
 )
 
 const (

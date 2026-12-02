@@ -11,8 +11,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/yjp8842/gpu-pool-manager/internal/httpapi"
-	"github.com/yjp8842/gpu-pool-manager/internal/ledger"
+	"github.com/GRIM-GPU/nebula/internal/httpapi"
+	"github.com/GRIM-GPU/nebula/internal/ledger"
 )
 
 func reservationRequest(requestID, node, profile, pod string) httpapi.ReservationRequest {
